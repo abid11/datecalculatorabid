@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Date Calculator — Days Between Dates &amp; Add/Subtract Days</title>
+    <meta
+      name="description"
+      content="Free UTC date calculator to count days between dates, add or subtract days, weeks, months, or years, calculate business days, and track live countdowns."
+    />
+    <link rel="canonical" href="https://datecalculatorabid.vercel.app/" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#1e3a8a" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Date Calculator" />
+    <meta property="og:url" content="https://datecalculatorabid.vercel.app/" />
+    <meta property="og:title" content="Date Calculator — Days Between Dates &amp; Add/Subtract Days" />
+    <meta
+      property="og:description"
+      content="Free UTC date calculator to count days between dates, add or subtract days, weeks, months, or years, calculate business days, and track live countdowns."
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Date Calculator — Days Between Dates &amp; Add/Subtract Days" />
+    <meta
+      name="twitter:description"
+      content="Free UTC date calculator to count days between dates, add or subtract days, weeks, months, or years, calculate business days, and track live countdowns."
+    />
+
+    <!-- Fonts: Plus Jakarta Sans (UI/Display), Source Serif 4 (Editorial Blog), JetBrains Mono (Tabular Figures) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Initial Structured Data (replaced dynamically per route by client SEO manager) -->
+    <script type="application/ld+json" id="route-jsonld">
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "WebApplication",
+          "name": "Date Calculator — Days Between Dates & Add/Subtract Days",
+          "url": "https://datecalculatorabid.vercel.app/",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "All",
+          "browserRequirements": "Requires JavaScript",
+          "description": "Free timezone-safe UTC date calculator to count days between dates, add or subtract days, weeks, months, or years, calculate business days, and track live countdowns.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How many days are between 2026-01-01 and 2026-01-31?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "There are 30 calendar days between 2026-01-01 and 2026-01-31 when the end date is excluded (4 weeks and 2 days, or 22 business days). When the end date is included, the span counts 31 calendar days."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why does this date calculator use UTC date math?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Standard local-time JavaScript dates shift by an hour during Daylight Saving Time transitions, which can occasionally round a 24-hour day to 23 or 25 hours and introduce off-by-one errors. UTC midnight timestamps have no Daylight Saving Time shifts, so every calendar day is always exactly 86,400,000 milliseconds."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between excluding and including the end date?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Excluding the end date measures the elapsed nights or 24-hour intervals between two dates (January 1 to January 31 equals 30 days). Including the end date counts both boundary calendar dates as active days (January 1 through January 31 inclusive equals 31 days), which is common for rental periods, leave allowances, and event schedules."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How are business days calculated?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Business days count Monday through Friday and exclude Saturdays and Sundays. Regional or company-specific public holidays are not automatically deducted because they vary by country, state, and employer."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are my dates saved or sent to a server?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Every calculation runs completely inside your browser with no backend, no account requirement, and no server storage. Only your cookie consent preference is saved in localStorage."
+              }
+            }
+          ]
+        }
+      ]
+    </script>
+  </head>
+  <body class="bg-[#FAFAFA] text-slate-900 antialiased selection:bg-[#1E3A8A]/15 selection:text-[#1E3A8A]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

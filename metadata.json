@@ -1,0 +1,6 @@
+{
+  "name": "Date Calculator",
+  "description": "Free timezone-safe UTC Date Calculator to count days between dates, add or subtract days and business days, and run live countdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
