@@ -8,7 +8,7 @@ export const ARTICLES_PART_1: Article[] = [
     description:
       'Learn the exact UTC method to calculate days between two dates without Daylight Saving Time bugs, with worked examples and month-length checks.',
     category: 'Fundamentals',
-    publishedDate: '2026-12-01',
+    publishedDate: 'December 28, 2026',
     updatedDate: '2026-12-27',
     readTime: '5 min read',
     excerpt:
@@ -67,7 +67,7 @@ export const ARTICLES_PART_1: Article[] = [
     description:
       'Step-by-step guide to adding or subtracting days, weeks, months, and years from any date, including month-end clamping and leap year handling.',
     category: 'Fundamentals',
-    publishedDate: '2026-12-03',
+    publishedDate: 'December 27, 2026',
     updatedDate: '2026-12-27',
     readTime: '5 min read',
     excerpt:
@@ -124,7 +124,7 @@ export const ARTICLES_PART_1: Article[] = [
     description:
       'Understand how business days differ from calendar days, how shipping and SLA windows skip weekends, and how to account for regional public holidays.',
     category: 'Business',
-    publishedDate: '2026-12-06',
+    publishedDate: 'December 27, 2026',
     updatedDate: '2026-12-27',
     readTime: '5 min read',
     excerpt:
@@ -204,7 +204,7 @@ export const ARTICLES_PART_1: Article[] = [
     description:
       'Convert any calendar span into exact weeks and remaining days, understand the 52-weeks-per-year rule, and avoid rounding errors in scheduling.',
     category: 'Planning',
-    publishedDate: '2026-12-09',
+    publishedDate: 'December 27, 2026',
     updatedDate: '2026-12-27',
     readTime: '5 min read',
     excerpt:
@@ -295,7 +295,7 @@ export const ARTICLES_PART_1: Article[] = [
     description:
       'Discover why leap years exist, how the Gregorian 4/100/400 rule decides if a year has 366 days, and which century years skip February 29.',
     category: 'Calendar Reference',
-    publishedDate: '2026-12-11',
+    publishedDate: 'December 27, 2026',
     updatedDate: '2026-12-27',
     readTime: '5 min read',
     excerpt:

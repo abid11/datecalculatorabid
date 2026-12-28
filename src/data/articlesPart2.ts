@@ -8,7 +8,7 @@ export const ARTICLES_PART_2: Article[] = [
     description:
       'Learn the exact difference between inclusive and exclusive day counting so you never suffer off-by-one errors on leave requests, rentals, or contracts.',
     category: 'Fundamentals',
-    publishedDate: '2026-12-14',
+    publishedDate: 'December 28, 2026',
     updatedDate: '2026-12-27',
     readTime: '5 min read',
     excerpt:
@@ -98,7 +98,7 @@ export const ARTICLES_PART_2: Article[] = [
     description:
       'Use backward scheduling, weekday checks, and realistic buffer intervals to plan project deadlines, launches, and filings without last-minute crunches.',
     category: 'Planning',
-    publishedDate: '2026-12-16',
+    publishedDate: 'December 27, 2026',
     updatedDate: '2026-12-27',
     readTime: '5 min read',
     excerpt:
@@ -182,7 +182,7 @@ export const ARTICLES_PART_2: Article[] = [
     description:
       'Complete table showing how many days are in every month of the year, cumulative day totals, easy memory tricks, and leap-year differences for February.',
     category: 'Calendar Reference',
-    publishedDate: '2026-12-19',
+    publishedDate: 'December 27, 2026',
     updatedDate: '2026-12-27',
     readTime: '5 min read',
     excerpt:
@@ -255,7 +255,7 @@ export const ARTICLES_PART_2: Article[] = [
     description:
       'Step-by-step methods to calculate accurate due dates for Net 30/60/90 invoices, 280-day pregnancy estimates (Naegele’s rule), and multi-week project milestones.',
     category: 'Planning',
-    publishedDate: '2026-12-22',
+    publishedDate: 'December 27, 2026',
     updatedDate: '2026-12-27',
     readTime: '5 min read',
     excerpt:
@@ -313,7 +313,7 @@ export const ARTICLES_PART_2: Article[] = [
     description:
       'Practical countdown planning strategies for launches, exams, weddings, and trips—how to break long timelines into calm, predictable checkpoints.',
     category: 'Planning',
-    publishedDate: '2026-12-25',
+    publishedDate: 'December 27, 2026',
     updatedDate: '2026-12-27',
     readTime: '5 min read',
     excerpt:

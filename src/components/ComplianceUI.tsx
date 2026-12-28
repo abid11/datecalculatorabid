@@ -57,7 +57,7 @@ export type ConsentChoice = 'accepted' | 'rejected' | null;
 
 export function readStoredConsent(): ConsentChoice {
   try {
-    const val = window.localStorage.getItem(COOKIE_STORAGE_KEY);
+    const val = (typeof window !== 'undefined' ? window.localStorage.getItem(COOKIE_STORAGE_KEY) : null);
     if (val === 'accepted' || val === 'rejected') return val;
     return null;
   } catch {

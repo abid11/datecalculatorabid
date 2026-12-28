@@ -26,11 +26,11 @@ function AppRoutes({ onOpenCookiePrefs }: { onOpenCookiePrefs: () => void }) {
   return <NotFoundPage />;
 }
 
-export default function App() {
+export default function App({ initialPath }: { initialPath?: string } = {}) {
   const [forceCookieBanner, setForceCookieBanner] = useState(false);
 
   return (
-    <RouterProvider>
+    <RouterProvider initialPath={initialPath}>
       <Layout onOpenCookiePrefs={() => setForceCookieBanner(true)}>
         <AppRoutes onOpenCookiePrefs={() => setForceCookieBanner(true)} />
       </Layout>
